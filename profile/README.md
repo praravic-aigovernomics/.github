@@ -8,19 +8,15 @@ models and tools at the point where AI economics meets AI governance.
 
 ---
 
-## 💰 AI Economics
+## 💰 AI Economics — `econ-*`
 Unit economics, tokenomics and business value for AI platforms and agents.
 
-| Repo | What it is | Status |
-|---|---|---|
-| `econ-ai-unit-economics` | Cost-per-outcome models for LLM and agent workloads | 🔄 In progress |
+Repos in this track start with `econ-`. 🔄 First repos in progress.
 
-## 🛡️ AI Governance
+## 🛡️ AI Governance — `gov-*`
 Controls, risk and accountability for AI and agentic systems.
 
-| Repo | What it is | Status |
-|---|---|---|
-| `gov-agent-controls` | Governance controls for autonomous agents | 🔄 In progress |
+Repos in this track start with `gov-`. 🔄 First repos in progress.
 
 ---
 
