@@ -25,7 +25,7 @@ Controls, risk and accountability for AI and agentic systems.
 ---
 
 ## About
-**Prasanna Ravichandran**, Senior FinOps Architect · 15+ years<br>
+**Prasanna Ravichandran**, Senior FinOps Architect & AI Governance Practitioner · 15+ years<br>
 Cloud & AI FinOps · AI cost governance · Governance for agentic systems
 
 - Multi-cloud FinOps across Azure, AWS and GCP, AI platform economics, HPC cost governance
