@@ -1,4 +1,4 @@
-# praravic-governomics
+# praravic-aigovernomics
 
 **AI Governomics: the economics and governance of AI, agents and agentic systems.**
 
@@ -11,16 +11,16 @@ models and tools at the point where AI economics meets AI governance.
 ## 💰 AI Economics
 Unit economics, tokenomics and business value for AI platforms and agents.
 
-| Repo | What it is | Status |
-|---|---|---|
-| `econ-*` | Cost-per-outcome models for LLM and agent workloads | 🔄 In progress |
+| Repo | What it is |
+|---|---|
+| `econ-*` | Cost-per-outcome models for LLM and agent workloads |
 
 ## 🛡️ AI Governance
 Controls, risk and accountability for AI and agentic systems.
 
-| Repo | What it is | Status |
-|---|---|---|
-| `gov-*` | Governance controls for autonomous agents | 🔄 In progress |
+| Repo | What it is |
+|---|---|
+| `gov-*` | Governance controls for autonomous agents |
 
 ---
 
