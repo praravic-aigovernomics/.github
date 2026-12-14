@@ -1,4 +1,4 @@
-# praravic-aigovernomics
+# Praravic-AIGovernomics
 
 **AI Governomics: the economics and governance of AI, agents and agentic systems.**
 
